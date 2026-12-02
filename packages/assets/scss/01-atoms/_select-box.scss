@@ -35,10 +35,10 @@
       left: 0;
     width: 100%;
     z-index: 2;
-    color: var(--mf-c-font-base);
+    color: var(--mds-interactive-brand-neutral-highest);
     font-weight: $fonts-light;
     border-width: 2px;
-    
+
     // Show native select in high contrast mode
 
     @media (forced-colors: active) {
@@ -58,7 +58,7 @@
       @media (-webkit-min-device-pixel-ratio:0) {
         outline-style: auto;
       }
-    
+
       // Focus on native select in high contrast mode
 
       @media (forced-colors: active) {
@@ -73,7 +73,7 @@
 
     &.has-error {
       border-color: var(--mf-c-bd-error);
-      
+
       // Fix error visibility in high contrast mode
 
       @media (forced-colors: active) {
@@ -82,7 +82,7 @@
 
       .ma__select-box__icon {
         border-color: var(--mf-c-bd-error);
-        
+
         @media (forced-colors: active) {
           border-color: Mark;
           border-width: 3px;
@@ -104,7 +104,7 @@
     white-space: nowrap;
     background-color: var(--mf-c-bg);
     border-color: var(--mf-c-bd-input);
-    
+
     // Hide custom link in high contrast mode
 
     @media (forced-colors: active) {
@@ -134,7 +134,7 @@
       margin: 0;
       transform: translateY(-2px) rotate(45deg);
     }
-    
+
     // Hide custom icon in high contrast mode
 
     @media (forced-colors: active) {

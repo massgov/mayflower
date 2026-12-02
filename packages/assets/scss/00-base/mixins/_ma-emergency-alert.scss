@@ -7,7 +7,7 @@
 @use "sass:color" as *;
 
 @mixin ma-emergency-alert ($color) {
-  color: var(--mf-c-font-base);
+  color: var(--mds-content-brand-neutral-default);
   background-color: mix($c-bg, $color, 90%);
 
     & + & {

@@ -225,7 +225,7 @@ $action-finder-border-color: mix($c-white, $c-primary,50%);
   }
 
   &--no-background &__category {
-    color: var(--mf-c-font-base);
+    color: var(--mds-content-brand-neutral-default);
   }
 
   &__search {
