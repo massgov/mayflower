@@ -19,14 +19,14 @@
 }
 
 .pika-label {
-  color: var(--mf-c-font-dark);
+  color: var(--mds-content-brand-neutral-default);
   font-size: $fonts-small;
 }
 
 .pika-table {
 
   th {
-    color: var(--mf-c-font-dark);
+    color: var(--mds-content-brand-neutral-default);
     font-size: $fonts-xsmall;
   }
 }
@@ -48,7 +48,7 @@
   }
 
   .is-disabled & {
-    color: var(--mf-c-font-base);
+    color: var(--mds-interactive-brand-neutral-highest);
     opacity: .5;
   }
 
