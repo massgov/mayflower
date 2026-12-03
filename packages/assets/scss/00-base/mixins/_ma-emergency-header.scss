@@ -16,8 +16,8 @@
   .ma__emergency-header__label {
 
     @if $color == $c-highlight {
-      color: rgba(var(--mds-content-brand-neutral-default), .8);
-      border-right-color: rgba(var(--mds-content-brand-neutral-default),.3);
+      color: rgba($c-font-base, .8);
+      border-right-color: rgba($c-font-base,.3);
 
       svg {
         fill: var(--mds-content-brand-neutral-default);
