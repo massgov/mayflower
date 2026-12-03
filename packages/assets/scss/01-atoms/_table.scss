@@ -7,7 +7,7 @@
 
   .ma__table__caption,
   & td > table caption {
-    color: var(--mf-c-font-heading);
+    color: var(--mds-content-brand-neutral-default);
     font-weight: $fonts-bold;
     line-height: 1.3;
     text-align: left;
@@ -27,7 +27,7 @@
     background-color: var(--mf-c-bg-subtle);
 
     th {
-      color: var(--mf-c-font-heading);
+      color: var(--mds-content-brand-neutral-default);
       border: none;
       line-height: 1.3;
     }

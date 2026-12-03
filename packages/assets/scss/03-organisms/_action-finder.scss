@@ -225,7 +225,7 @@ $action-finder-border-color: mix($c-white, $c-primary,50%);
   }
 
   &--no-background &__category {
-    color: var(--mf-c-font-base);
+    color: var(--mds-content-brand-neutral-default);
   }
 
   &__search {
@@ -284,7 +284,7 @@ $action-finder-border-color: mix($c-white, $c-primary,50%);
     .ma__decorative-link {
 
       a {
-        color: var(--mf-c-font-link);
+        color: var(--mds-interactive-brand-primary-mid);
 
         &:hover {
           border-color: var(--mf-c-link);

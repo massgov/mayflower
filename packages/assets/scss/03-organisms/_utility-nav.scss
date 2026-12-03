@@ -81,7 +81,7 @@ $utility-nav-height: 43px;
     display: block;
     font-size: $fonts-medium;
     line-height: 1.45;
-    color: var(--mf-c-font-base);
+    color: var(--mds-interactive-brand-neutral-highest);
 
     @media ($bp-header-toggle-min) {
       line-height: 2;
@@ -202,7 +202,7 @@ $utility-nav-height: 43px;
     .goog-te-gadget-simple a {
 
       @include ma-chevron;
-      color: var(--mf-c-font-base);
+      color: var(--mds-interactive-brand-neutral-highest);
       transform: none;
       border: 0;
 
@@ -296,7 +296,7 @@ $utility-nav-height: 43px;
       max-width: 720px;
 
       a {
-        color: var(--mf-c-font-link);
+        color: var(--mds-interactive-brand-primary-mid);
         border-bottom-color: var(--mf-c-font-link);
       }
     }

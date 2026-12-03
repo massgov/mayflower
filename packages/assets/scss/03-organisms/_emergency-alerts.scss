@@ -140,7 +140,7 @@ $colors: (
     &__hide--#{$class} {
 
       @if $c == $c-warning {
-        color: var(--mf-c-font-base);
+        color: var(--mds-interactive-brand-neutral-highest);
 
       } @else {
         color: var(--mf-c-font-inverse);

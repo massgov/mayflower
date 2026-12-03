@@ -48,7 +48,7 @@
   @for $i from 2 through 6 {
     h#{$i} {
       margin-top: 0;
-      color: var(--mf-c-font-heading);
+      color: var(--mds-content-brand-neutral-default);
       font-weight: $fonts-bold;
 
       @include ma-heading($i+1);

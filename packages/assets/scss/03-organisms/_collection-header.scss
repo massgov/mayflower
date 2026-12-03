@@ -6,7 +6,7 @@
 
   &__inner {
     color: var(--mf-c-font-inverse);
-  
+
     @include ma-container;
     display: flex;
     justify-content: space-between;
@@ -20,29 +20,29 @@
   }
 
   &--dark-font &__inner {
-    color: var(--mf-c-font-dark);
+    color: var(--mds-content-brand-neutral-default);
   }
 
   &--dark-font &__inner &__title {
-    color: var(--mf-c-font-dark);
+    color: var(--mds-content-brand-neutral-default);
   }
 
   &__description {
     font-size: $fonts-large;
     font-weight: $fonts-normal;
   }
-  
+
   &__image {
     display: none;
     max-width: 175px;
     min-width: 100px;
     max-height: 100px;
     margin-left: 1rem;
-  
+
     @media ($bp-small-min) {
       display: block;
     }
   }
 
-  
+
 }

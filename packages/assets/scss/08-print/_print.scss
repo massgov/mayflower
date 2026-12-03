@@ -14,7 +14,7 @@
   }
 
   body {
-    color: var(--mf-c-font-heading) !important;
+    color: var(--mds-content-brand-neutral-default) !important;
   }
 
   /* Print typography - spacing and weight (no font-size changes) */
@@ -245,7 +245,7 @@
   .sidebar--colored .ma__comp-heading {
     padding-left: 0;
     margin-left: 0;
-    color: var(--mf-c-font-heading) !important;
+    color: var(--mds-content-brand-neutral-default) !important;
   }
 
   .ma__location-listing__results,
@@ -361,7 +361,7 @@
     .ma__page-banner-legacy__title,
     .ma__page-banner-legacy__description {
       width: 100%;
-      color: var(--mf-c-font-heading);
+      color: var(--mds-content-brand-neutral-default);
       padding: 0;
     }
 
@@ -379,7 +379,7 @@
       width: 100%;
       height: auto;
       top: 0;
-      color: var(--mf-c-font-heading);
+      color: var(--mds-content-brand-neutral-default);
 
       &::before {
         display: none;
@@ -445,7 +445,7 @@
   .ma__colored-heading,
   .ma__comp-heading {
     padding: 0 !important;
-    color: var(--mf-c-font-heading) !important;
+    color: var(--mds-content-brand-neutral-default) !important;
   }
 
   .ma__rich-text,
@@ -546,7 +546,7 @@
 
     .ma__action-step__header {
       padding: 20px 0 0;
-      color: var(--mf-c-font-heading);
+      color: var(--mds-content-brand-neutral-default);
     }
 
     .ma__action-step__icon {
@@ -659,7 +659,7 @@
 
     .ma__featured-item__title-container {
       background-color: transparent;
-      color: var(--mf-c-font-heading);
+      color: var(--mds-content-brand-neutral-default);
       position: relative;
       display: inline-block;
       width: 100%;

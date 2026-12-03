@@ -5,7 +5,7 @@
 @mixin ma-emergency-header ($color: $c-highlight) {
 
   @if $color == $c-highlight {
-    color: var(--mf-c-font-base);
+    color: var(--mds-content-brand-neutral-default);
 
   } @else {
     color: var(--mf-c-font-inverse);
@@ -20,7 +20,7 @@
       border-right-color: rgba($c-font-base,.3);
 
       svg {
-        fill: var(--mf-c-font-base);
+        fill: var(--mds-content-brand-neutral-default);
       }
     } @else {
       color: var(--mf-c-font-inverse);
@@ -39,7 +39,7 @@
     @if $color == $c-highlight {
 
       .ma__content-link {
-        color: var(--mf-c-font-base);
+        color: var(--mds-content-brand-neutral-default);
         border-bottom: 1px solid rgba($c-font-base, .5);
 
         &:hover {

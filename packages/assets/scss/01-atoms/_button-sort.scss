@@ -36,12 +36,12 @@
 //theme
 
 .ma__button-sort {
-  color: var(--mf-c-font-link);
+  color: var(--mds-interactive-brand-primary-mid);
   font-weight: $fonts-bold;
 
   &--asc,
   &--dsc {
-    color: var(--mf-c-font-base);
+    color: var(--mds-interactive-brand-neutral-highest);
   }
 
   &:before {

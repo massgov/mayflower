@@ -560,7 +560,7 @@ body.ma-disable-menu-transition {
             position: relative;
             top: auto;
             right: auto;
-            color: var(--mf-c-font-base);
+            color: var(--mds-content-brand-neutral-default);
             z-index: $z-overlay;
 
             transition: max-height 0.6s ease-in-out;
@@ -603,7 +603,7 @@ body.ma-disable-menu-transition {
 
             & .ma__utility-panel {
               background-color: var(--mf-c-white);
-              color: var(--mf-c-font-base);
+              color: var(--mds-content-brand-neutral-default);
 
               @include ma-reset-list;
 
@@ -628,7 +628,7 @@ body.ma-disable-menu-transition {
               position: relative;
               line-height: 1.33;
               padding: 0 20px 10px 20px;
-              color: var(--mf-c-font-base);
+              color: var(--mds-content-brand-neutral-default);
               margin-bottom: 0;
             }
 
@@ -638,7 +638,7 @@ body.ma-disable-menu-transition {
 
             & .ma__utility-panel__item {
               background-color: var(--mf-c-white);
-              color: var(--mf-c-font-base);
+              color: var(--mds-content-brand-neutral-default);
               margin: 0;
               display: block;
 
@@ -663,7 +663,7 @@ body.ma-disable-menu-transition {
               font-weight: $fonts-normal;
               line-height: 1.33;
               padding: 10px 20px 10px 30px;
-              color: var(--mf-c-font-base);
+              color: var(--mds-interactive-brand-neutral-highest);
 
               &:hover {
                 text-decoration: underline;
@@ -729,7 +729,7 @@ body.ma-disable-menu-transition {
       background-color: tint($c-font-link, 90%);
       border-color: tint($c-font-link, 50%);
       box-shadow: $box-shadow;
-      color: var(--mf-c-font-link);
+      color: var(--mds-interactive-brand-primary-mid);
       font-size: $fonts-medium;
 
       @media ($bp-x-small-max) {

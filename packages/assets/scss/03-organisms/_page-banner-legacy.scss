@@ -484,7 +484,7 @@ $text-shadow: 0px 4px 4px rgba(0, 0, 0, 0.25);
 
     &--white {
       background-color: white;
-      color: var(--mf-c-font-base);
+      color: var(--mds-content-brand-neutral-default);
 
       &:before {
         background-color: white;
@@ -499,10 +499,10 @@ $text-shadow: 0px 4px 4px rgba(0, 0, 0, 0.25);
       }
     }
 
-    &--white &__icon, 
+    &--white &__icon,
     &--white &__title,
     &--white &__description {
-        color: var(--mf-c-font-base);
+      color: var(--mds-content-brand-neutral-default);
     }
 }
 

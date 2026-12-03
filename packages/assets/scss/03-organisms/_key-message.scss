@@ -333,7 +333,7 @@ $colors: (
         @if ($c == $c-primary or $c == $c-primary-alt or $c == $c-primary-alt-dark) {
           color: var(--mf-c-font-inverse);
         } @else {
-          color: var(--mf-c-font-base);
+          color: var(--mds-content-brand-neutral-default);
         }
       }
     }

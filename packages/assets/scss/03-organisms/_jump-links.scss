@@ -294,12 +294,12 @@
       }
 
       &.is-active a {
-        color: var(--mf-c-font-base);
+        color: var(--mds-interactive-brand-neutral-highest);
         font-weight: $fonts-bold;
       }
 
       &.is-active:hover a {
-        color: var(--mf-c-font-base);
+        color: var(--mds-interactive-brand-neutral-highest);
         border-bottom-color: transparent;
       }
 

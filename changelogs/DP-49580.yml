@@ -1,0 +1,7 @@
+Fixed:
+  - project: Assets, React
+    component: CSS
+    description: Updated all font colors to use the new design system variables
+    issue: DP-49580
+    impact: Minor
+
