@@ -80,7 +80,7 @@
 
   &__radio:checked + &__text {
     background-color: var(--mf-c-bay-blue);
-    color: var(--mf-c-font-inverse);
+    color: var(--mds-base-white);
   }
 
   // Element that wraps the content, but is located after the input.

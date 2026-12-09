@@ -5,7 +5,7 @@
 @use "ma-border-decorative" as *;
 
 @mixin ma-comp-heading($c-underline:transparent) {
-  
+
   @if ($c-underline == transparent) {
 
     @include ma-border-decorative;
@@ -21,7 +21,7 @@
 
     a {
       border: none;
-      color: var(--mf-c-font-heading);
+      color: var(--mds-interactive-brand-neutral-highest);
     }
   }
 }

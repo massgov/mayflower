@@ -91,10 +91,10 @@ button {
 .ma__button--tertiary {
 
   @include ma-button("solid",$c-gray-light);
-  color: var(--mf-c-font-base);
+  color: var(--mds-interactive-brand-neutral-highest);
 
   svg {
-    color: var(--mf-c-gray-darkest);
+    color: var(--mds-interactive-brand-neutral-highest);
   }
 }
 

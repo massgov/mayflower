@@ -5,10 +5,10 @@
 @mixin ma-emergency-header ($color: $c-highlight) {
 
   @if $color == $c-highlight {
-    color: var(--mf-c-font-base);
+    color: var(--mds-content-brand-neutral-default);
 
   } @else {
-    color: var(--mf-c-font-inverse);
+    color: var(--mds-base-white);
   }
   background-color: rgba($color, 1);
   border-color: rgba($color, 1);
@@ -20,14 +20,14 @@
       border-right-color: rgba($c-font-base,.3);
 
       svg {
-        fill: var(--mf-c-font-base);
+        fill: var(--mds-content-brand-neutral-default);
       }
     } @else {
-      color: var(--mf-c-font-inverse);
+      color: var(--mds-base-white);
       border-right-color: rgba($c-font-inverse,.3);
 
       svg {
-        fill: var(--mf-c-font-inverse);
+        fill: var(--mds-base-white);
       }
     }
 
@@ -39,7 +39,7 @@
     @if $color == $c-highlight {
 
       .ma__content-link {
-        color: var(--mf-c-font-base);
+        color: var(--mds-content-brand-neutral-default);
         border-bottom: 1px solid rgba($c-font-base, .5);
 
         &:hover {
@@ -49,7 +49,7 @@
     } @else {
 
       .ma__content-link {
-        color: var(--mf-c-font-inverse);
+        color: var(--mds-base-white);
         border-bottom: 1px solid rgba($c-font-inverse, .5);
 
         &:hover {

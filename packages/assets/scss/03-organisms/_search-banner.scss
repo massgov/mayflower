@@ -295,12 +295,12 @@
   .ma__page-intro {
 
     h1 {
-      color: var(--mf-c-font-inverse);
+      color: var(--mds-base-white);
       font-weight: $fonts-light;
     }
 
     &__sub-title {
-      color: var(--mf-c-font-inverse);
+      color: var(--mds-base-white);
       font-weight: $fonts-light;
     }
   }
@@ -308,14 +308,14 @@
   // backward compatible with v5.6 - title was replaced with Page Intro
 
   &__title {
-    color: var(--mf-c-font-inverse);
+    color: var(--mds-base-white);
     font-weight: $fonts-light;
   }
 
   // backward compatible with v5.6 - intro was replaced with Page Intro
 
   &__intro {
-    color: var(--mf-c-font-inverse);
+    color: var(--mds-base-white);
     font-weight: $fonts-light;
   }
 
@@ -327,25 +327,25 @@
     }
 
     &::-webkit-input-placeholder {
-      color: var(--mf-c-font-medium);
+      color: var(--mds-interactive-brand-neutral-mid);
       font-weight: $fonts-light;
       font-style: italic;
     }
 
     &:-moz-placeholder { /* Firefox 18- */
-      color: var(--mf-c-font-medium);
+      color: var(--mds-interactive-brand-neutral-mid);
       font-weight: $fonts-light;
       font-style: italic;
     }
 
     &::-moz-placeholder {  /* Firefox 19+ */
-      color: var(--mf-c-font-medium);
+      color: var(--mds-interactive-brand-neutral-mid);
       font-weight: $fonts-light;
       font-style: italic;
     }
 
     &:-ms-input-placeholder {
-      color: var(--mf-c-font-medium);
+      color: var(--mds-interactive-brand-neutral-mid);
       font-weight: $fonts-light;
       font-style: italic;
     }
@@ -353,7 +353,7 @@
 
   &__button {
     background-color: rgba($c-white,0.75);
-    color: var(--mf-c-font-base);
+    color: var(--mds-interactive-brand-neutral-highest);
     font-weight: $fonts-bold;
 
     & > svg {
@@ -362,10 +362,10 @@
 
     &:hover {
       background-color: var(--mf-c-primary-alt);
-      color: var(--mf-c-font-inverse);
+      color: var(--mds-base-white);
 
       & > svg {
-        fill: var(--mf-c-font-inverse);
+        fill: var(--mds-base-white);
       }
     }
   }
@@ -373,11 +373,11 @@
   &__links {
 
     .ma__comp-heading {
-      color: var(--mf-c-font-inverse);
+      color: var(--mds-base-white);
     }
 
     .ma__decorative-link a {
-      color: var(--mf-c-font-inverse);
+      color: var(--mds-base-white);
       font-weight: $fonts-light;
 
       &:hover {
@@ -395,7 +395,7 @@
     &__icon {
 
       & > svg {
-        fill: var(--mf-c-font-inverse);
+        fill: var(--mds-base-white);
       }
     }
 
@@ -411,7 +411,7 @@
   &__icon {
 
     & > svg {
-      fill: var(--mf-c-font-inverse);
+      fill: var(--mds-base-white);
     }
   }
 

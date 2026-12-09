@@ -55,7 +55,7 @@
 
       span {
         // text-and-icons/brand/neutral-default
-        color: var(--mf-c-font-base);
+        color: var(--mds-interactive-brand-neutral-highest);
         -webkit-text-stroke-width: 0;
         font-weight: $fonts-bold;
       }
@@ -103,14 +103,14 @@
 
         @include ma-link-underline;
         padding: var(--mds-space-2xs) 0;
-        color: var(--mf-c-font-base);
+        color: var(--mds-interactive-brand-neutral-highest);
         font-size: $fonts-large;
         font-weight: $fonts-normal;
 
         &:hover {
           border-bottom-width: 2px;
           // --mds-background-adaptive-brand-neutral-high
-          border-bottom-color: var(--mf-c-font-base);
+          border-bottom-color: var(--mds-interactive-brand-neutral-highest);
         }
       }
     }

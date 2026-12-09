@@ -17,10 +17,10 @@ $colors: (
       background-color: $c;
 
       @if ($c == $c-primary or $c == $c-primary-alt) {
-        color: var(--mf-c-font-inverse);
+        color: var(--mds-base-white);
 
         .ma__campaign-video__title {
-          color: var(--mf-c-font-inverse);
+          color: var(--mds-base-white);
         }
 
         a {
@@ -30,7 +30,7 @@ $colors: (
           &:hover,
           &:active,
           &:focus {
-            color: var(--mf-c-font-inverse);
+            color: var(--mds-base-white);
           }
         }
 

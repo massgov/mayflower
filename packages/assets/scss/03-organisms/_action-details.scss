@@ -150,7 +150,7 @@
   &__title {
 
     @include ma-heading-colored($c-primary-alt);
-    color: var(--mf-c-font-inverse);
+    color: var(--mds-base-white);
     font-weight: $fonts-bold;
   }
 
@@ -171,12 +171,12 @@
       font-weight: $fonts-normal;
 
       &.is-active {
-        color: var(--mf-c-font-base);
+        color: var(--mds-interactive-brand-neutral-highest);
         font-weight: $fonts-bold;
       }
 
       &:hover {
-        color: var(--mf-c-font-base);
+        color: var(--mds-interactive-brand-neutral-highest);
       }
     }
 
