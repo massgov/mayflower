@@ -277,7 +277,7 @@
       transition: border 0.4s ease;
 
       &:hover {
-        border-bottom-color: var(--mf-c-font-link);
+        border-bottom-color: var(--mds-interactive-brand-primary-mid);
       }
 
       &::after {
@@ -287,8 +287,8 @@
         transform: translateY(-50%) rotate(45deg);
         right: 0;
         display: inline-block;
-        border-right: 4px solid var(--mf-c-font-link);
-        border-bottom: 4px solid var(--mf-c-font-link);
+        border-right: 4px solid var(--mds-interactive-brand-primary-mid);
+        border-bottom: 4px solid var(--mds-interactive-brand-primary-mid);
         height: 10px;
         width: 10px;
         transition: all .2s;

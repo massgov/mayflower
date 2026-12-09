@@ -172,7 +172,7 @@
       background-color: darken($c-bg-subtle, 10%);
 
       a {
-        border-bottom-color: var(--mf-c-font-link);
+        border-bottom-color: var(--mds-interactive-brand-primary-mid);
       }
     }
 
@@ -246,7 +246,7 @@
   &__link {
 
     a:hover {
-      border-bottom-color: var(--mf-c-font-link);
+      border-bottom-color: var(--mds-interactive-brand-primary-mid);
     }
 
     svg {
