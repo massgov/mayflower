@@ -180,7 +180,7 @@
 
   &__title {
     background-image: linear-gradient(-60deg, transparent, transparent 35px, $c-primary-alt 35px);
-    color: var(--mf-c-font-inverse);
+    color: var(--mds-base-white);
     font-weight: $fonts-bold;
   }
 
@@ -422,7 +422,7 @@
     width: 35px;
     height: 35px;
     background-color: var(--mf-c-primary);
-    color: var(--mf-c-font-inverse);
+    color: var(--mds-base-white);
 
     .sticky-nav-open & {
       display: block;

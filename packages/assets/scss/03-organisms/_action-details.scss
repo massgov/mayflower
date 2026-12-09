@@ -150,7 +150,7 @@
   &__title {
 
     @include ma-heading-colored($c-primary-alt);
-    color: var(--mf-c-font-inverse);
+    color: var(--mds-base-white);
     font-weight: $fonts-bold;
   }
 

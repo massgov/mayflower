@@ -43,7 +43,7 @@
     font-weight: $fonts-bolder;
 
     &:hover {
-      color: var(--mf-c-font-inverse);
+      color: var(--mds-base-white);
     }
   }
 
@@ -64,6 +64,6 @@
   }
 
   .is-today.is-selected & {
-    color: var(--mf-c-font-inverse);
+    color: var(--mds-base-white);
   }
 }

@@ -220,7 +220,7 @@ $action-finder-border-color: mix($c-white, $c-primary,50%);
   }
 
   &__category {
-    color: var(--mf-c-font-inverse);
+    color: var(--mds-base-white);
     font-weight: $fonts-normal;
   }
 
@@ -231,10 +231,10 @@ $action-finder-border-color: mix($c-white, $c-primary,50%);
   &__search {
 
     button {
-      color: var(--mf-c-font-inverse);
+      color: var(--mds-base-white);
 
       svg {
-        fill: var(--mf-c-font-inverse);
+        fill: var(--mds-base-white);
       }
     }
   }
@@ -265,7 +265,7 @@ $action-finder-border-color: mix($c-white, $c-primary,50%);
     .ma__decorative-link {
 
       a {
-        color: var(--mf-c-font-inverse);
+        color: var(--mds-base-white);
 
         &:hover {
           border-color: rgba($c-font-inverse, .5);

@@ -14,7 +14,7 @@
 }
 
 .blogpost-collection-header--inner {
-  color: var(--mf-c-font-inverse);
+  color: var(--mds-base-white);
   display: flex;
   align-items: center;
   justify-content: space-between;
@@ -43,7 +43,7 @@
   font-size: $fonts-2xlarge;
 
   a {
-    color: var(--mf-c-font-inverse);
+    color: var(--mds-base-white);
 
     &:hover {
       border-bottom-color: var(--mf-c-white);

@@ -16,7 +16,7 @@ $textcolors: (
 
 .ma__page-banner {
   background-color: var(--mf-c-primary);
-  color: var(--mf-c-font-inverse);
+  color: var(--mds-base-white);
   margin-bottom: 20px;
 
   @each $class, $c in $bgcolors {

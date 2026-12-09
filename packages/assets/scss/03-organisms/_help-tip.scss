@@ -76,7 +76,7 @@ $border-width: 1px;
 
     &--active, &:hover {
       background-color: var(--mf-c-primary);
-      color: var(--mf-c-font-inverse);
+      color: var(--mds-base-white);
 
       svg {
         fill: mix($c-white, $c-font-link, 70%);

@@ -45,17 +45,17 @@
           color: var(--mf-c-gray-darkest);
         }
       } @else {
-        color: var(--mf-c-font-inverse);
+        color: var(--mds-base-white);
 
         svg {
-          color: var(--mf-c-font-inverse);
+          color: var(--mds-base-white);
         }
       }
 
     }
     // outline - secondary usage
     @else {
-      background-color: var(--mf-c-font-inverse);
+      background-color: var(--mds-base-white);
       border-color: rgba($color,.5);
 
       &:hover:not(:disabled) {
@@ -86,10 +86,10 @@
         }
 
         &:hover:not(:disabled) {
-          color: var(--mf-c-font-inverse);
+          color: var(--mds-base-white);
 
           svg {
-            color: var(--mf-c-font-inverse);
+            color: var(--mds-base-white);
           }
         }
       }

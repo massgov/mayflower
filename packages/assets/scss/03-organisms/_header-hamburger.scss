@@ -262,7 +262,7 @@ body.ma-disable-menu-transition {
     border: none;
     font-size: 19.2px;// Maintain the same font size regardless of the screensize.
     font-weight: 700;
-    color: var(--mf-c-font-inverse);
+    color: var(--mds-base-white);
     padding-right: 30px;
     padding-left: 20px;
     transition: transform 0.5s ease;
@@ -339,7 +339,7 @@ body.ma-disable-menu-transition {
   &__menu-icon {
     border-radius: 1px;
     cursor: pointer;
-    background-color: var(--mf-c-font-inverse);
+    background-color: var(--mds-base-inverse);
     display: block;
     height: 2px;
     position: absolute;
@@ -354,7 +354,7 @@ body.ma-disable-menu-transition {
     &:after {
       cursor: pointer;
       content: '';
-      background-color: var(--mf-c-font-inverse);
+      background-color: var(--mds-base-inverse);
       display: block;
       height: 2px;
       position: absolute;

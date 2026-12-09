@@ -143,7 +143,7 @@ $colors: (
         color: var(--mds-interactive-brand-neutral-highest);
 
       } @else {
-        color: var(--mf-c-font-inverse);
+        color: var(--mds-base-white);
       }
     }
     &--#{$class} {

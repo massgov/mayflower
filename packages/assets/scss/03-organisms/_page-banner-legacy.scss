@@ -46,7 +46,7 @@ $text-shadow: 0px 4px 4px rgba(0, 0, 0, 0.25);
     padding-top: 8px;
     width: $icon-width;
     display: inline-block;
-    color: var(--mf-c-font-inverse);
+    color: var(--mds-base-white);
 
     a {
       display: inline-block;
@@ -59,7 +59,7 @@ $text-shadow: 0px 4px 4px rgba(0, 0, 0, 0.25);
     margin-bottom: 0;
     vertical-align: middle;
     z-index: 1;
-    color: var(--mf-c-font-inverse);
+    color: var(--mds-base-white);
 
     @media ($bp-medium-min) {
       font-size: $fonts-8xlarge;
@@ -86,7 +86,7 @@ $text-shadow: 0px 4px 4px rgba(0, 0, 0, 0.25);
   &__description,
   &__unlinked-title,
   .ma__decorative-link {
-    color: var(--mf-c-font-inverse);
+    color: var(--mds-base-white);
     font-weight: $fonts-normal;
     letter-spacing: $letter-spacing-small;
     line-height: 2.188rem;
@@ -110,14 +110,14 @@ $text-shadow: 0px 4px 4px rgba(0, 0, 0, 0.25);
   }
 
   .ma__decorative-link a {
-    color: var(--mf-c-font-inverse);
+    color: var(--mds-base-white);
 
     &:hover {
       border-bottom-color: rgba($c-font-inverse, 0.5);
     }
 
     svg {
-      fill: rgba(var(--mf-c-font-inverse), 0.5);
+      fill: rgba(var(--mds-base-white), 0.5);
     }
   }
 
@@ -142,7 +142,7 @@ $text-shadow: 0px 4px 4px rgba(0, 0, 0, 0.25);
 
   &__buttons-label {
     font-weight: $fonts-bold;
-    color: var(--mf-c-font-inverse);
+    color: var(--mds-base-white);
     margin-right: 1rem;
     margin-top: 1rem;
     letter-spacing: $letter-spacing-large;
