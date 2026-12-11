@@ -41,7 +41,7 @@
   background-size: 40px 100%, 40px 100%, 14px 100%, 14px 100%;
   background-position: 0 0, 100%, 0 0, 100%;
   background-attachment: local, local, scroll, scroll;
-  border: 2px solid var(--mf-c-gray-light);
+  border: 2px solid var(--mds-border-brand-neutral-low);
   overflow-x: auto;
 
   @media ($bp-medium-max) {
@@ -59,7 +59,7 @@
 .ma__table--responsive .sticky-thead {
     background: var(--mf-c-bg);
     border-collapse: collapse;
-    box-shadow: 0 0 0 2px var(--mf-c-gray-light);
+    box-shadow: 0 0 0 2px var(--mds-border-brand-neutral-low);
     left: 0;
     opacity: 0;
     overflow: hidden;
@@ -121,5 +121,5 @@
     border-collapse: collapse;
     border-spacing: 0;
     text-align: left;
-    box-shadow: 0 0 0 2px var(--mf-c-gray-light);
+    box-shadow: 0 0 0 2px var(--mds-border-brand-neutral-low);
 }
