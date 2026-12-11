@@ -7,7 +7,7 @@ Add an icon to the Mayflower Figma icon library and export it for development
 * Flatten the icon, and remove masks, excess layers, strokes and shapes
 * Export the icon as SVG
 * Name the SVG using kebab-case, for example: arrow.svg, date-picker.svg
-* Optimize the icon using [SVGOMG](https://svgomg.net/) or a similar tool
+* Optimize the icon using [SVGOMG](https://jakearchibald.github.io/svgomg/) or a similar tool
 * Add the icon into the appropriate group(s) in Mayflower Figma icon library. 
 
 Before optimization (1kb):
