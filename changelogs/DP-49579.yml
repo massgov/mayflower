@@ -1,6 +1,5 @@
-Fixed:
+Changed:
   - project: Assets, React
-    component: CSS
-    description: Updated all border colors to use the new design system variables
+    description: Updated border colors that used the mayflower semantic border tokens (--mf-c-bd-*) to use the new design system variables. All other border changes that do not use the mayflower border tokens will be part of ticket DP-49618. (#2099)
     issue: DP-49579
     impact: Minor

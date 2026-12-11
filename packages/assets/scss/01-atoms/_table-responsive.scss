@@ -59,7 +59,7 @@
 .ma__table--responsive .sticky-thead {
     background: var(--mf-c-bg);
     border-collapse: collapse;
-    box-shadow: 0 0 0 2px var(--mf-c-gray-light);
+    box-shadow: 0 0 0 2px var(--mds-border-brand-neutral-low);
     left: 0;
     opacity: 0;
     overflow: hidden;
@@ -121,5 +121,5 @@
     border-collapse: collapse;
     border-spacing: 0;
     text-align: left;
-    box-shadow: 0 0 0 2px var(--mf-c-gray-light);
+    box-shadow: 0 0 0 2px var(--mds-border-brand-neutral-low);
 }
