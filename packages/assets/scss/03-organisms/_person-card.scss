@@ -95,7 +95,7 @@
     height: 5px;
     transform: skew(-30deg);
     width: 100%;
-    background-color: var(--mds-background-section-brand-neutral-low); // closest to MDS equivalent of divider color
+    background-color: var(--mds-border-brand-neutral-low); // this is actually used as a border
 
     @media ($bp-large-extended-min) {
       display: none;
