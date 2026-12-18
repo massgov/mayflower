@@ -45,6 +45,8 @@ export default (function(window, document, $) {
                 // maxBounds,
             });
 
+        mymap.attributionControl.setPrefix(false);
+
         // Observe and react to container resizing
         const resizeObserver = new ResizeObserver(() => {
             mymap.invalidateSize();
