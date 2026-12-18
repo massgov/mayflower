@@ -37,7 +37,7 @@ $quaternary-colors: (
 
       @if $c == $c-highlight {
         border-color: $c;
-        color: var(--mf-c-font-base);
+        color: var(--mds-interactive-brand-neutral-highest);
       } @else {
         color: $c;
       }
@@ -90,7 +90,7 @@ $quaternary-colors: (
   &:hover {
 
     @include ma-button("solid", $c-primary-alt);
-    color: var(--mf-c-font-inverse);
+    color: var(--mds-base-white);
 
     svg {
       fill: var(--mf-c-white);
@@ -123,7 +123,7 @@ $quaternary-colors: (
   &:hover.ma__button-icon--tertiary {
 
     @include ma-button("solid", $c-gray-light);
-    color: var(--mf-c-font-base);
+    color: var(--mds-interactive-brand-neutral-highest);
 
     svg {
       fill: var(--mf-c-gray-darkest);
@@ -215,7 +215,7 @@ $quaternary-colors: (
     min-height: unset;
     border: none;
     display: inline-block;
-    color: var(--mf-c-font-inverse);
+    color: var(--mds-base-white);
     background-color: var(--mf-c-primary-alt);
 
     &.ma__button-icon > svg {
@@ -228,7 +228,7 @@ $quaternary-colors: (
         background-color: $c;
 
         @if $c == $c-highlight {
-          color: var(--mf-c-font-base);
+          color: var(--mds-interactive-brand-neutral-highest);
 
           &.ma__button-icon > svg {
             fill: rgba($c-gray-darkest, 0.5);

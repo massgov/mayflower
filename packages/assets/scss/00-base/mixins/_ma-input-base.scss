@@ -5,7 +5,7 @@
 @mixin input-base {
   background-color: var(--mf-c-bg);
   border: 2px solid var(--mf-c-bd-input);
-  color: var(--mf-c-font-base);
+  color: var(--mds-content-brand-neutral-default);
   font-size: $fonts-large;
   font-weight: $fonts-light;
   max-width: 100%;

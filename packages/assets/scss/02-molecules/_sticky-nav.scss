@@ -4,7 +4,7 @@
 
 @use "00-base/configure" as *;
 
-.ma__sticky-nav { 
+.ma__sticky-nav {
 
   @include clearfix;
 
@@ -136,12 +136,12 @@
       display: block;
 
       a {
-        color: var(--mf-c-font-base);
+        color: var(--mds-interactive-brand-neutral-highest);
         font-weight: $fonts-bold;
       }
 
       &:hover a {
-        color: var(--mf-c-font-base);
+        color: var(--mds-interactive-brand-neutral-highest);
         border-bottom-color: transparent;
       }
 
@@ -207,7 +207,7 @@
     margin-top: -20px;
     margin-bottom: 20px;
     padding-bottom: 3px;
-  
+
     @media ($bp-medium-min) {
       background-color: var(--mf-c-gray-lightest);
       box-shadow: $box-shadow;
@@ -240,13 +240,13 @@
         text-align: left;
         background-color: transparent;
         font-weight: $fonts-bold;
-        color: var(--mf-c-font-link);
+        color: var(--mds-interactive-brand-primary-mid);
       }
 
       &.is-active {
 
         a {
-          color: var(--mf-c-font-base);
+          color: var(--mds-interactive-brand-neutral-highest);
         }
       }
 
@@ -259,7 +259,7 @@
         border-top: none;
 
         a {
-          color: var(--mf-c-font-base);
+          color: var(--mds-interactive-brand-neutral-highest);
           border-bottom: none;
         }
 
@@ -267,22 +267,22 @@
           border-bottom-color: var(--mf-c-primary-alt-lighter);
 
           a {
-            color: var(--mf-c-font-base);
+            color: var(--mds-interactive-brand-neutral-highest);
           }
         }
 
         &.is-active {
           border-bottom-color: var(--mf-c-primary-alt);
-          
+
           &:hover {
             border-bottom-color: var(--mf-c-primary-alt-lighter);
 
             a {
-              color: var(--mf-c-font-base);
+              color: var(--mds-interactive-brand-neutral-highest);
             }
           }
         }
       }
     }
-  }   
+  }
 }

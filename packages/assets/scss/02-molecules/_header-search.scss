@@ -25,10 +25,10 @@ $bp-header-search-reduce-button: "max-width: 700px";
     border-color: var(--mf-c-bd);
 
     @media (forced-colors: active) {
-      color: var(--mf-c-font-inverse);
+      color: var(--mds-base-white);
 
       &::placeholder {
-        color: var(--mf-c-font-inverse);
+        color: var(--mds-base-white);
         forced-color-adjust: none;
         opacity: 1;
       }
@@ -91,7 +91,7 @@ $bp-header-search-reduce-button: "max-width: 700px";
 
       svg {
         width: $fonts-medium;
-        height: $fonts-medium; 
+        height: $fonts-medium;
         margin-right: 1rem;
         flex-shrink: 0;
       }
@@ -122,7 +122,7 @@ $bp-header-search-reduce-button: "max-width: 700px";
 
       &-scope {
         font-size: $fonts-small;
-        color: var(--mf-c-font-detail);
+        color: var(--mds-content-brand-neutral-muted);
         font-style: italic;
         margin-left: 0.5rem;
       }
@@ -140,22 +140,22 @@ $bp-header-search-reduce-button: "max-width: 700px";
         font-size: $fonts-medium;
         border-top: 1px solid var(--mf-c-bd);
         width: 100%;
-  
+
         &:hover, &.hover {
           background-color: var(--mf-c-bg-section);
         }
-  
+
         &-text {
           display: block;
         }
-  
+
         &-input {
           font-weight: $fonts-bold;
         }
-  
+
         &-scope {
           font-size: $fonts-small;
-          color: var(--mf-c-font-detail);
+          color: var(--mds-interactive-brand-neutral-high);
           font-style: italic;
           margin-left: 0.5rem;
         }

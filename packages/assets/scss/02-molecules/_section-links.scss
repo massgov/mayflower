@@ -180,7 +180,7 @@
     text-align: left;
 
     .ma_section_links--header_mobile {
-      color: var(--mf-c-font-heading);
+      color: var(--mds-content-brand-neutral-default);
     }
 
     @media ($bp-x-small-max) {
@@ -292,7 +292,7 @@
     }
 
     svg {
-      fill: var(--mf-c-font-link);
+      fill: var(--mds-interactive-brand-primary-mid);
     }
 
   }
@@ -313,7 +313,7 @@
     }
 
     svg {
-      fill: var(--mf-c-font-link);
+      fill: var(--mds-interactive-brand-primary-mid);
     }
 
     a:hover {

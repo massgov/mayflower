@@ -17,7 +17,7 @@
     cursor: pointer;
     font-weight: $fonts-light;
     font-size: $fonts-medium;
-    color: var(--mf-c-font-link);
+    color: var(--mds-interactive-brand-primary-mid);
 
     a {
       font-weight: $fonts-normal;
@@ -28,7 +28,7 @@
     &:after {
       content: "\2191";
       line-height: 1;
-      color: var(--mf-c-font-link);
+      color: var(--mds-interactive-brand-primary-mid);
       margin-left: .25em;
     }
 

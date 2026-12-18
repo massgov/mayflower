@@ -55,7 +55,7 @@
   }
 
   &__type {
-    color: var(--mf-c-font-detail);
+    color: var(--mds-content-brand-neutral-muted);
     font-weight: $fonts-bold;
   }
 
@@ -64,7 +64,7 @@
   }
 
   &__message {
-    color: var(--mf-c-font-base);
+    color: var(--mds-content-brand-neutral-default);
     font-weight: $fonts-light;
   }
 }

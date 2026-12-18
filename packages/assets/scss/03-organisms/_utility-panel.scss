@@ -5,7 +5,7 @@ $bp-utility-panel-reduce-links-max: "max-width:1120px";
 
 .ma__utility-panel {
   background-color: var(--mf-c-primary);
-  color: var(--mf-c-font-inverse);
+  color: var(--mds-base-white);
 
   @media ($bp-header-toggle-min) {
 
@@ -68,7 +68,7 @@ $bp-utility-panel-reduce-links-max: "max-width:1120px";
       padding-right: 28px;
 
       svg {
-        fill: var(--mf-c-font-inverse);
+        fill: var(--mds-base-white);
       }
     }
 
@@ -77,7 +77,7 @@ $bp-utility-panel-reduce-links-max: "max-width:1120px";
       font-size: $fonts-large;
       margin: 0;
       text-align: left;
-      color: var(--mf-c-font-inverse);
+      color: var(--mds-base-white);
       font-weight: $fonts-normal;
 
       @media ($bp-header-toggle-min) and ($bp-utility-panel-reduce-links-max) {

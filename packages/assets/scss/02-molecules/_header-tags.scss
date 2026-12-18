@@ -117,7 +117,7 @@
   font-weight: 600;
 
   &__label {
-    color: var(--mf-c-font-detail);
+    color: var(--mds-content-brand-neutral-muted);
   }
 
   &__terms {
@@ -127,7 +127,7 @@
       font-weight: $fonts-normal;
 
       &:hover {
-        border-color: var(--mf-c-font-link);
+        border-color: var(--mds-interactive-brand-primary-mid);
       }
     }
 
