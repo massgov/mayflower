@@ -102,12 +102,12 @@
 
   label,
   legend {
-    color: var(--mf-c-font-detail);
+    color: var(--mds-content-brand-neutral-default);
   }
 
   &__clear {
-    color: var(--mf-c-font-base);
+    color: var(--mds-interactive-brand-neutral-highest);
     font-weight: $fonts-bold;
-    border-bottom-color: var(--mf-c-font-base);
+    border-bottom-color: var(--mds-interactive-brand-neutral-highest);
   }
 }

@@ -25,10 +25,10 @@ $bp-header-search-reduce-button: "max-width: 700px";
     border-color: var(--mds-border-brand-neutral-low);
 
     @media (forced-colors: active) {
-      color: var(--mf-c-font-inverse);
+      color: var(--mds-base-white);
 
       &::placeholder {
-        color: var(--mf-c-font-inverse);
+        color: var(--mds-base-white);
         forced-color-adjust: none;
         opacity: 1;
       }
@@ -122,7 +122,7 @@ $bp-header-search-reduce-button: "max-width: 700px";
 
       &-scope {
         font-size: $fonts-small;
-        color: var(--mf-c-font-detail);
+        color: var(--mds-content-brand-neutral-muted);
         font-style: italic;
         margin-left: 0.5rem;
       }
@@ -155,7 +155,7 @@ $bp-header-search-reduce-button: "max-width: 700px";
 
         &-scope {
           font-size: $fonts-small;
-          color: var(--mf-c-font-detail);
+          color: var(--mds-interactive-brand-neutral-high);
           font-style: italic;
           margin-left: 0.5rem;
         }

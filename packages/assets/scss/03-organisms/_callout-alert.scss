@@ -86,7 +86,7 @@
   //default
 
   &__content {
-    color: var(--mf-c-font-base);
+    color: var(--mds-content-brand-neutral-default);
     background-color: mix($c-white, $c-warning, 90%);
     border-color: mix($c-white, $c-warning, 50%);
     box-shadow: $box-shadow;

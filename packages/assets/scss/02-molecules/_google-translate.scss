@@ -140,7 +140,8 @@ body > .skiptranslate {
   &-reset-button {
     background-color: var(--mds-base-white);
     border-color: var(--mds-border-brand-primary-mid);
-    color: var(--mds-content-brand-primary-mid);
+    color: var(--mds-interactive-brand-primary-mid);
+
 
     &:hover {
       background-color: var(--mds-interactive-brand-primary-high);

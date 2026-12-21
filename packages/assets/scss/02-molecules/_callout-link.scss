@@ -80,7 +80,7 @@
     display: inline-flex;
     justify-content: space-between;
     margin-bottom: 10px;
-    color: var(--mf-c-font-detail);
+    color: var(--mds-content-brand-neutral-default);
 
     @media ($bp-small-min) {
         margin-bottom: 15px;
@@ -99,7 +99,7 @@
     line-height: 1;
     padding-top: 15px;
     display: flex;
-    color: var(--mf-c-font-base);
+    color: var(--mds-content-brand-neutral-default);
     font-weight: $fonts-bold;
   }
 

@@ -172,7 +172,7 @@
       background-color: darken($c-bg-subtle, 10%);
 
       a {
-        border-bottom-color: var(--mf-c-font-link);
+        border-bottom-color: var(--mds-interactive-brand-primary-mid);
       }
     }
 
@@ -183,7 +183,7 @@
         background-color: rgba($c-primary,.8);
 
         a {
-          border-bottom-color: var(--mf-c-font-inverse);
+          border-bottom-color: var(--mds-base-white);
         }
       }
     }
@@ -195,7 +195,7 @@
         background-color: rgba($c-primary-alt,.8);
 
         a {
-          border-bottom-color: var(--mf-c-font-inverse);
+          border-bottom-color: var(--mds-base-white);
         }
       }
     }
@@ -207,7 +207,7 @@
         background-color: rgba($c-gray-dark,.8);
 
         a {
-          border-bottom-color: var(--mf-c-font-inverse);
+          border-bottom-color: var(--mds-base-white);
         }
       }
     }
@@ -246,7 +246,7 @@
   &__link {
 
     a:hover {
-      border-bottom-color: var(--mf-c-font-link);
+      border-bottom-color: var(--mds-interactive-brand-primary-mid);
     }
 
     svg {
@@ -259,15 +259,15 @@
   &__item--dark-gray &__link {
 
     a {
-      color: var(--mf-c-font-inverse);
+      color: var(--mds-base-white);
 
       &:hover {
-        border-bottom-color: var(--mf-c-font-inverse);
+        border-bottom-color: var(--mds-base-white);
       }
     }
 
     svg {
-      fill: rgba(var(--mf-c-font-inverse), .5);
+      fill: rgba(var(--mds-base-white), .5);
     }
   }
 }

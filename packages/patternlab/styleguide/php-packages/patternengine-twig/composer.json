@@ -27,7 +27,7 @@
 	"require": {
 		"php":                    "^8.4.27",
 		"pattern-lab/core": "^2.0.0",
-		"twig/twig":        "^3.30"
+		"twig/twig":        "^3.32.1"
 	},
 	"extra": {
 		"patternlab": {

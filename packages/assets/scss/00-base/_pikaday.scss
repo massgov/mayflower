@@ -19,21 +19,21 @@
 }
 
 .pika-label {
-  color: var(--mf-c-font-dark);
+  color: var(--mds-content-brand-neutral-default);
   font-size: $fonts-small;
 }
 
 .pika-table {
 
   th {
-    color: var(--mf-c-font-dark);
+    color: var(--mds-content-brand-neutral-default);
     font-size: $fonts-xsmall;
   }
 }
 
 .pika-button {
   background-color: var(--mf-c-bg-section);
-  color: var(--mf-c-font-base);
+  color: var(--mds-content-brand-neutral-default);
   font-size: $fonts-xsmall;
   font-weight: $fonts-normal;
   text-align: center;
@@ -43,12 +43,12 @@
     font-weight: $fonts-bolder;
 
     &:hover {
-      color: var(--mf-c-font-inverse);
+      color: var(--mds-base-white);
     }
   }
 
   .is-disabled & {
-    color: var(--mf-c-font-base);
+    color: var(--mds-interactive-brand-neutral-highest);
     opacity: .5;
   }
 
@@ -64,6 +64,6 @@
   }
 
   .is-today.is-selected & {
-    color: var(--mf-c-font-inverse);
+    color: var(--mds-base-white);
   }
 }

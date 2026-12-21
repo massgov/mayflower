@@ -55,7 +55,7 @@
     @media ($bp-medium-min) {
       margin-top: 4px;
     }
-  
+
     @media ($bp-x-large-min) {
       margin-top: 8px;
     }
@@ -77,7 +77,7 @@
 .ma__collapsible-header {
 
   &__button {
-    color: var(--mf-c-font-base);
+    color: var(--mds-interactive-brand-neutral-highest);
     background-color: var(--mf-c-bg-section);
 
     .is-open & {

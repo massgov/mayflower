@@ -108,13 +108,13 @@ body {
     @media ($bp-large-min) {
       height: 15px;
       background-color: var(--mf-c-primary);
-      color: var(--mf-c-font-inverse);
+      color: var(--mds-base-white);
     }
 
     &--mobile {
       height: 15px;
       background-color: var(--mf-c-primary);
-      color: var(--mf-c-font-inverse);
+      color: var(--mds-base-white);
       position: fixed;
         top: 0;
         left: 0;
@@ -195,7 +195,7 @@ body {
       transition: left .5s, visibility .5s;
       z-index: $z-dropdown;
       font-weight: $fonts-bold;
-      color: var(--mf-c-font-inverse);
+      color: var(--mds-base-white);
 
       &:before {
         border-left: 3px solid;
@@ -212,8 +212,8 @@ body {
         transform-origin: 75% 75%;
         vertical-align: middle;
         width: .65em;
-        border-left-color: var(--mf-c-font-inverse);
-        border-top-color: var(--mf-c-font-inverse);
+        border-left-color: var(--mds-base-inverse);
+        border-top-color: var(--mds-base-inverse);
       }
 
       span {
@@ -410,7 +410,7 @@ body {
 
   &__menu-button {
     font-weight: $fonts-bold;
-    color: var(--mf-c-font-inverse);
+    color: var(--mds-base-white);
 
     span:first-child {
       opacity: 0.7;
@@ -418,11 +418,11 @@ body {
   }
 
   &__menu-icon {
-    background-color: var(--mf-c-font-inverse);
+    background-color: var(--mds-base-inverse);
 
     &:before,
     &:after {
-      background-color: var(--mf-c-font-inverse);
+      background-color: var(--mds-base-inverse);
     }
 
     .show-menu & {
@@ -432,14 +432,14 @@ body {
     &:before {
 
       .show-menu & {
-        background-color: var(--mf-c-font-inverse);
+        background-color: var(--mds-base-inverse);
       }
     }
 
     &:after {
 
       .show-menu & {
-        background-color: var(--mf-c-font-inverse);
+        background-color: var(--mds-base-inverse);
       }
     }
   }
@@ -459,7 +459,7 @@ body {
       background-color: mix($c-white, $c-font-link, 90%);
       border-color: mix($c-white, $c-font-link, 50%);
       box-shadow: $box-shadow;
-      color: var(--mf-c-font-link);
+      color: var(--mds-interactive-brand-primary-mid);
       font-size: $fonts-medium;
 
       @media ($bp-large-min) {

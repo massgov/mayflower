@@ -106,7 +106,7 @@ $page-header-widget-width: 350px;
     font-weight: $fonts-bold;
     letter-spacing: $letter-spacing-large;
     text-transform: uppercase;
-    color: var(--mf-c-font-detail);
+    color: var(--mds-content-brand-neutral-muted);
 
     @media ($bp-small-min) {
       font-size: $fonts-large;
@@ -262,7 +262,7 @@ $page-header-widget-width: 350px;
   }
 
   &__sub-title {
-    color: var(--mf-c-font-heading);
+    color: var(--mds-content-brand-neutral-default);
     font-weight: $fonts-bold;
   }
 

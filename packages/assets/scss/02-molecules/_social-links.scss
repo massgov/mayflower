@@ -17,7 +17,7 @@
   }
 
   &__label {
-    color: var(--mf-c-font-detail);
+    color: var(--mds-content-brand-neutral-muted);
     display: inline-block;
     font-size: $fonts-smaller;
     letter-spacing: $letter-spacing-large;
@@ -64,11 +64,11 @@
       width: 32px;
     }
 
-    
+
     &:hover {
       opacity: .7;
     }
-    
+
     & > svg {
       height: 100%;
       width: 100%;
@@ -98,7 +98,7 @@
       background-color: var(--mf-c-primary);
 
       & > svg {
-        color: var(--mf-c-white);    
+        color: var(--mf-c-white);
       }
     }
 
@@ -106,7 +106,7 @@
       background-color: var(--mf-c-primary-alt);
 
       & > svg {
-        color: var(--mf-c-white);    
+        color: var(--mf-c-white);
       }
     }
 
